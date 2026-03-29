@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre o Curso - ADS</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css" />
+</head>
+<body>
+  <ion-app>
+    <ion-header>
+      <ion-toolbar color="tertiary">
+        <ion-buttons slot="start">
+          <ion-back-button default-href="index.html"></ion-back-button>
+        </ion-buttons>
+        <ion-title>Sobre o Curso</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content class="ion-padding">
+      <ion-card mode="ios">
+        <ion-img src="https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?auto=format&fit=crop&q=80&w=400" alt="Programação"></ion-img>
+        
+        <ion-card-header>
+          <ion-card-subtitle>Tecnologia da Informação</ion-card-subtitle>
+          <ion-card-title>Análise e Desenvolvimento de Sistemas</ion-card-title>
+        </ion-card-header>
+
+        <ion-card-content style="text-align: justify; font-size: 1.05em; line-height: 1.6;">
+          O curso de Análise e Desenvolvimento de Sistemas foca na criação, projeto e implementação de soluções tecnológicas. 
+          Aprendemos a analisar requisitos, modelar bancos de dados e desenvolver softwares e aplicativos modernos. 
+          É uma formação dinâmica, voltada para resolver problemas reais e otimizar processos através da programação e da inovação constante.
+        </ion-card-content>
+
+        <div class="ion-padding">
+          <ion-button expand="block" color="medium" fill="outline" href="index.html">
+            <ion-icon name="arrow-back-outline" slot="start"></ion-icon>
+            Voltar ao Início
+          </ion-button>
+        </div>
+      </ion-card>
+    </ion-content>
+  </ion-app>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

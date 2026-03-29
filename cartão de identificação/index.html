@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartão de Identificação</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css" />
+</head>
+<body>
+  <ion-app>
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title>ID Digital - Calouro</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content class="ion-padding ion-text-center">
+      <ion-card mode="ios" style="margin-top: 40px; padding: 20px;">
+        <ion-avatar style="margin: 0 auto; width: 120px; height: 120px; border: 3px solid #3880ff;">
+          <img src="image.png" />
+        </ion-avatar>
+
+        <ion-card-header>
+          <ion-card-title>NOME: [Bruno de Sá Oliveira]</ion-card-title>
+          
+          <ion-card-subtitle>MATRÍCULA: [25103944]</ion-card-subtitle>
+        </ion-card-header>
+
+        <ion-card-content>
+          <p style="font-size: 1.1em;"><strong>Unidade:</strong> [Bonsucesso/ Manhã]</p>
+          <p>Curso de Análise e Desenvolvimento de Sistemas</p>
+
+          <ion-button expand="block" href="sobre.html" style="margin-top: 30px;">
+            Ver Mais Detalhes (Sobre)
+          </ion-button>
+        </ion-card-content>
+      </ion-card>
+    </ion-content>
+  </ion-app>
+</body>
+</html>
